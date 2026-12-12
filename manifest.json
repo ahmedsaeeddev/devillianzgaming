@@ -1,0 +1,17 @@
+{
+  "name": "Devilian'z Gaming Zone",
+  "short_name": "Devilian'z",
+  "description": "Made for the Gamers — Karachi, Pakistan",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090f",
+  "theme_color": "#09090f",
+  "icons": [
+    {
+      "src": "image.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
